@@ -1,0 +1,34 @@
+*{
+    text-align:center;
+    
+
+}
+.div{
+    width: 200px;
+    height: 200px;
+    border: 4px solid black;
+    border-radius:25%;
+    margin:10px;
+}
+.outc{
+    display: flex;
+    justify-content: center;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background-color: yellow;
+}
+.green{
+    background-color: green;
+}
+.purple{
+    background-color: purple;
+}
+.gameflash{
+    background-color: white;
+}
+.userflash{
+    background-color: pink;
+}
